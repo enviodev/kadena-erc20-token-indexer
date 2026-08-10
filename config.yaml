@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=./node_modules/envio/evm.schema.json
 name: stKDAIndexer
+disable_default_cross_chain: true # recommended; default in HyperIndex v4
 description: stKDA Indexer built with HyperIndex by Envio
 chains:
     - id: 5920
